@@ -1,5 +1,7 @@
 # Back-end (Spring Boot) – o que foi feito e por quê
 
+Front-end (Angular): https://github.com/MiguelSouza0/controle-gastos
+
 ## Minha parte
 1. Inicialização e configuração do Spring Boot
 2. Persistência com JPA + H2 (entidade `Gasto` e `GastoRepository`)
