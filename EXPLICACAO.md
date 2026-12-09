@@ -59,6 +59,8 @@ A entidade, com os mesmos campos da interface `Gasto` do Angular
 - `@Id`: chave primária.
 - `@GeneratedValue(strategy = GenerationType.IDENTITY)`: o banco gera o id
   sozinho (1, 2, 3...).
+- `BigDecimal` pro valor: guarda dinheiro exato (o `Double` pode errar
+  centavos). No banco vira `NUMERIC(38,2)`, com duas casas decimais.
 - `LocalDate` pra data: o Angular manda `"2026-12-08"` e o Spring converte
   automaticamente.
 - Getters e setters: o Spring/Jackson usa eles pra montar o JSON e pra ler o

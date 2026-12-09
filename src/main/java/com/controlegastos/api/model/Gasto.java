@@ -7,6 +7,7 @@ import jakarta.persistence.Id;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Positive;
+import java.math.BigDecimal;
 import java.time.LocalDate;
 
 // Cada objeto Gasto vira uma linha na tabela "gasto"
@@ -21,7 +22,7 @@ public class Gasto {
     @NotBlank
     private String descricao;
     @NotNull @Positive
-    private Double valor;
+    private BigDecimal valor; // BigDecimal: dinheiro sem erro de arredondamento
     @NotBlank
     private String categoria;
     @NotNull
@@ -33,8 +34,8 @@ public class Gasto {
     public String getDescricao() { return descricao; }
     public void setDescricao(String descricao) { this.descricao = descricao; }
 
-    public Double getValor() { return valor; }
-    public void setValor(Double valor) { this.valor = valor; }
+    public BigDecimal getValor() { return valor; }
+    public void setValor(BigDecimal valor) { this.valor = valor; }
 
     public String getCategoria() { return categoria; }
     public void setCategoria(String categoria) { this.categoria = categoria; }
